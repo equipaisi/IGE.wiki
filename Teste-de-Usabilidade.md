@@ -15,12 +15,13 @@
 
 UT identificou corretamente o "menu" a clicar para registar a habitação.
 
-1. UT perguntou o nome à pessoa, e inserindo-o no campo Proprietário, porém não carregou no botão "CRIAR";
-2. UT teve dificuldade ao inserir o código-postal;
-3. UT carregou em "Registar" sem perguntar se tinha fotografia da habitação primeiro.
-4. UT não compreendeu para que serve o mapa no canto inferior direito.
+1. UT perguntou o nome à pessoa, e inserindo-o no campo Proprietário, porém não carregou no botão "CRIAR"
+2. UT teve dificuldade ao inserir o código-postal
+3. UT carregou em "Registar" sem perguntar se tinha fotografia da habitação primeiro
+4. UT não compreendeu para que serve o mapa no canto inferior direito
 
 **Notas:**
+
 1. UT sugeriu que a criação de um proprietário fosse automática na finalização do registo da habitação.
 2. Reverter à utilização de uma textbox para este campo.
 3. Como é que se vai carregar as fotos? No modelo atual é o proprietário que tem que fornecer as fotos, através de uma pen drive que traria consigo, porém imaginemos que se esquece de trazer as fotos consigo, nesse caso não seria possível finalizar o registo da sua habitação.
