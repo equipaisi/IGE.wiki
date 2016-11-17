@@ -15,6 +15,8 @@
 
 UT identificou corretamente o "menu" a clicar para registar a habitação. ("Registar habitação")
 
+**Problemas:**
+
 1. UT perguntou o nome à pessoa, e inserindo-o no campo Proprietário, porém não carregou no botão "CRIAR"
 2. UT teve dificuldade ao inserir o código-postal
 3. UT carregou em "Registar" sem perguntar se tinha fotografia da habitação primeiro
@@ -29,9 +31,21 @@ UT identificou corretamente o "menu" a clicar para registar a habitação. ("Reg
 
 ## Tarefa 2:
 
+**Problemas:**
+
+1.
+2.
+
+**Notas:**
+
+1.
+2.
+
 ## Tarefa 3:
 
 UT identificou corretamente o "menu" a clicar para pesquisar a habitação com informação a alterar. ("Pesquisar habitação")
+
+**Problemas:**
 
 1. UT ficou confusa com os campos de localização da habitação "Distrito", "Concelho" e "Freguesia"
 2. UT ficou confusa com os campos "Universidade" e "Curso"
