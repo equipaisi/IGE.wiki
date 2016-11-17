@@ -56,6 +56,8 @@ UT identificou corretamente o "menu" a clicar para pesquisar a habitação com i
 2. "O que é que a universidade tem a ver com uma habitação". UT não compreendeu que são campos de filtragem de residentes da habitação. Arranjar forma de clarificar esta potencial confusão.
 
 ## Geral
+* UT tentou carregar no Enter para validar as suas credenciais de login
 * Inconsistência entre letras maiúsculas e minúsculas nos botões
 * Logótipo em tamanhos diferentes entre o _Login_ e o _Main_
 * "Muito tradicional" e "Demasiado Windows 3.5"
+* Sugestão de um único campo na pesquisa de proprietários, pois "Nome" e "BI" pode dar a ideia que é necessário preencher os dois campos para a pesquisa ser possível
