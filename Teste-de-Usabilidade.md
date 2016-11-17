@@ -10,6 +10,7 @@
 1. "Pessoa entra na imobiliária com o intuito de publicitar a sua habitação" -> Registar habitação de um novo proprietário
 2. "Proprietário tem uma nova habitação para publicitar" ->  Registar habitação de um proprietariado já existente no sistema
 3. "Proprietário fez obras numa das suas habitações e quer agora essa habitação tem mais um quarto" -> Alterar dados de uma determinada habitação
+4. "Aluno entra na imobiliário e quer encontrar um quarto para arrendar a 10 minutos a pé do IPCA em Barcelos" -> Pesquisar habitação
 
 ### Tarefa 1:
 
@@ -33,13 +34,13 @@ UT identificou corretamente o "menu" a clicar para registar a habitação. ("Reg
 
 **Problemas:**
 
-1.
-2.
+1. UT seleciona o menu "Pesquisa Proprietário"
+2. "BI? Onde foi introduzido o BI no registo de um proprietário"
 
 **Notas:**
 
-1.
-2.
+1. UT selecionou o menu "errado".
+2. Relembrar que o UT não carregou no botão "CRIAR" no registo da habitação, logo não se deparou com o pedido da informação do BI na criação de um proprietário.
 
 ## Tarefa 3:
 
@@ -54,6 +55,16 @@ UT identificou corretamente o "menu" a clicar para pesquisar a habitação com i
 
 1. UT não compreende porque é necessário especificar estes dados todos, e sugere um único campo "Localidade". 
 2. "O que é que a universidade tem a ver com uma habitação". UT não compreendeu que são campos de filtragem de residentes da habitação. Arranjar forma de clarificar esta potencial confusão.
+
+## Tarefa 4:
+
+**Problemas:**
+
+1. asd
+
+**Notas:**
+
+1. asd
 
 ## Geral
 * UT tentou carregar no Enter para validar as suas credenciais de login
