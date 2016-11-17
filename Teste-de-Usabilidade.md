@@ -4,7 +4,7 @@
 
 **Utilizador teste:** Mulher, na casa dos quarentas, com mais de 20 anos de experiência informática, porém quase exclusivamente em sistemas Macintosh.
 
-**Set up:** Foi explicado o âmbito da aplicação ao utilizador teste e pedido que fosse cumprindo uma determinada tarefa da lista de tarefas. Foi-lhe pedido também que exprimisse os seus pensamentos em voz alta no decorrer de cada uma destas tarefas.
+**Set Up:** Foi explicado o âmbito da aplicação ao utilizador teste e pedido que fosse cumprindo uma determinada tarefa da lista de tarefas. Foi-lhe pedido também que exprimisse os seus pensamentos em voz alta no decorrer de cada uma destas tarefas.
 
 ## Tarefas:
 1. "Pessoa entra na imobiliária com o intuito de publicitar a sua habitação" -> Registar habitação de um novo proprietário
@@ -13,7 +13,7 @@
 
 ### Tarefa 1:
 
-UT identificou corretamente o "menu" a clicar para registar a habitação.
+UT identificou corretamente o "menu" a clicar para registar a habitação. ("Registar habitação")
 
 1. UT perguntou o nome à pessoa, e inserindo-o no campo Proprietário, porém não carregou no botão "CRIAR"
 2. UT teve dificuldade ao inserir o código-postal
@@ -26,6 +26,20 @@ UT identificou corretamente o "menu" a clicar para registar a habitação.
 2. Reverter à utilização de uma textbox para este campo.
 3. Como é que se vai carregar as fotos? No modelo atual é o proprietário que tem que fornecer as fotos, através de uma pen drive que traria consigo, porém imaginemos que se esquece de trazer as fotos consigo, nesse caso não seria possível finalizar o registo da sua habitação.
 4. UT sugeriu que em vez de um mapa onde estaria a localização da habitação, que fosse um mapa que além da habitação mostrasse pontos de interesse à sua volta. Esta ideia, tem uma consequência boa, que é o funcionário poder introduzir essa informação na descrição da habitação, como mais-valias dessa habitação.
+
+## Tarefa 2:
+
+## Tarefa 3:
+
+UT identificou corretamente o "menu" a clicar para pesquisar a habitação com informação a alterar. ("Pesquisar habitação")
+
+1. UT ficou confusa com os campos de localização da habitação "Distrito", "Concelho" e "Freguesia"
+2. UT ficou confusa com os campos "Universidade" e "Curso"
+
+**Notas:**
+
+1. UT não compreende porque é necessário especificar estes dados todos, e sugere um único campo "Localidade". 
+2. "O que é que a universidade tem a ver com uma habitação". UT não compreendeu que são campos de filtragem de residentes da habitação. Arranjar forma de clarificar esta potencial confusão.
 
 ## Geral
 * Inconsistência entre letras maiúsculas e minúsculas nos botões
