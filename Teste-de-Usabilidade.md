@@ -10,7 +10,7 @@
 1. "Pessoa entra na imobiliária com o intuito de publicitar a sua habitação" -> Registar habitação de um novo proprietário
 2. "Proprietário tem uma nova habitação para publicitar" ->  Registar habitação de um proprietariado já existente no sistema
 3. "Proprietário fez obras numa das suas habitações e quer agora essa habitação tem mais um quarto" -> Alterar dados de uma determinada habitação
-4. "Aluno entra na imobiliário e quer encontrar um quarto para arrendar a 10 minutos a pé do IPCA em Barcelos" -> Pesquisar habitação
+4. "Aluno entra na imobiliária e quer encontrar um quarto para arrendar a 10 minutos a pé do IPCA em Barcelos" -> Pesquisar habitação
 
 ### Tarefa 1:
 
@@ -53,8 +53,8 @@ UT identificou corretamente o "menu" a clicar para pesquisar a habitação com i
 
 **Notas:**
 
-1. UT não compreende porque é necessário especificar estes dados todos, e sugere um único campo "Localidade". 
-2. "O que é que a universidade tem a ver com uma habitação?". UT não compreendeu que são campos de filtragem de residentes da habitação. Arranjar forma de clarificar esta potencial confusão.
+1. UT não compreende porque é necessário especificar todos estes dados, e sugere um único campo "Localidade". 
+2. "O que é que a universidade tem a ver com uma habitação?". UT não compreendeu que são campos de filtragem de residentes da habitação. Encontrar forma de clarificar esta potencial confusão.
 
 ## Tarefa 4:
 
@@ -62,14 +62,14 @@ UT identificou corretamente o "menu" a clicar para pesquisar a habitação com i
 
 1. UT teve dificuldade em inserir o valor do custo mensal da habitação, devido à falta de sensibilidade do slider
 2. UT ficou confusa com o campo "Quartos". "Não é só para alugar um quarto?"
-3. Não dá para filtrar por despesas incluídas, por exemplo
-4. Não dá para filtrar por distância à universidade
+3. Não é possível filtrar por despesas incluídas, por exemplo
+4. Não é possível filtrar por distância à universidade
 5. Fotos demasiado pequenas
 6. Ver e comparar várias habitações
 
 **Notas:**
 
-1. Devia dar para inserir o valor do custo diretamente, com uma texbox talvez. Ou então ver se dá para aumentar a sensibilidade do slider.
+1. Devia dar para inserir o valor do custo diretamente, com uma texbox talvez. Ou então ver se é possível aumentar a sensibilidade do slider.
 2. Decidir se faz sentido alugar mais de um quarto
 
 Como mostrar informação ao estudante? Enviar por email esta informação?
