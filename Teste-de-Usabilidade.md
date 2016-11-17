@@ -11,7 +11,22 @@
 2. "Proprietário tem uma nova habitação para publicitar" ->  Registar habitação de um proprietariado já existente no sistema
 3. "Proprietário fez obras numa das suas habitações e quer agora essa habitação tem mais um quarto" -> Alterar dados de uma determinada habitação
 
-### Geral
+### Tarefa 1:
+
+UT identificou corretamente o "menu" a clicar para registar a habitação.
+
+1. UT perguntou o nome à pessoa, e inserindo-o no campo Proprietário, porém não carregou no botão "CRIAR";
+2. UT teve dificuldade ao inserir o código-postal;
+3. UT carregou em "Registar" sem perguntar se tinha fotografia da habitação primeiro.
+4. UT não compreendeu para que serve o mapa no canto inferior direito.
+
+**Notas:**
+1. UT sugeriu que a criação de um proprietário fosse automática na finalização do registo da habitação.
+2. Reverter à utilização de uma textbox para este campo.
+3. Como é que se vai carregar as fotos? No modelo atual é o proprietário que tem que fornecer as fotos, através de uma pen drive que traria consigo, porém imaginemos que se esquece de trazer as fotos consigo, nesse caso não seria possível finalizar o registo da sua habitação.
+4. UT sugeriu que em vez de um mapa onde estaria a localização da habitação, que fosse um mapa que além da habitação mostrasse pontos de interesse à sua volta. Esta ideia, tem uma consequência boa, que é o funcionário poder introduzir essa informação na descrição da habitação.
+
+## Geral
 * Inconsistência entre letras maiúsculas e minúsculas nos botões
 * Logótipo em tamanhos diferentes entre o _Login_ e o _Main_
 * "Muito tradicional" e "Demasiado Windows 3.5"
