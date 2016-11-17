@@ -25,7 +25,7 @@ UT identificou corretamente o "menu" a clicar para registar a habitação.
 1. UT sugeriu que a criação de um proprietário fosse automática na finalização do registo da habitação.
 2. Reverter à utilização de uma textbox para este campo.
 3. Como é que se vai carregar as fotos? No modelo atual é o proprietário que tem que fornecer as fotos, através de uma pen drive que traria consigo, porém imaginemos que se esquece de trazer as fotos consigo, nesse caso não seria possível finalizar o registo da sua habitação.
-4. UT sugeriu que em vez de um mapa onde estaria a localização da habitação, que fosse um mapa que além da habitação mostrasse pontos de interesse à sua volta. Esta ideia, tem uma consequência boa, que é o funcionário poder introduzir essa informação na descrição da habitação.
+4. UT sugeriu que em vez de um mapa onde estaria a localização da habitação, que fosse um mapa que além da habitação mostrasse pontos de interesse à sua volta. Esta ideia, tem uma consequência boa, que é o funcionário poder introduzir essa informação na descrição da habitação, como mais-valias dessa habitação.
 
 ## Geral
 * Inconsistência entre letras maiúsculas e minúsculas nos botões
